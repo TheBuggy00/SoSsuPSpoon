@@ -1,0 +1,6 @@
+{
+  "name": "DuoRoue — Double Roue Numérique",
+  "description": "Double-clic molette pour faire tourner deux roues numériques interactives avec du texte, YouTube et Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
